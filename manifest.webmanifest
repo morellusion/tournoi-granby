@@ -1,0 +1,31 @@
+{
+ "name": "Tournoi des Étoiles de Granby (site non officiel)",
+ "short_name": "Granby",
+ "lang": "fr",
+ "description": "Horaire, résultats, classements et prédictions : Tournoi des Étoiles de Granby. Site non officiel.",
+ "start_url": "./",
+ "scope": "/",
+ "display": "standalone",
+ "background_color": "#0b4a24",
+ "theme_color": "#0b4a24",
+ "icons": [
+  {
+   "src": "icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icons/icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
